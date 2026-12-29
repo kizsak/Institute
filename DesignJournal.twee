@@ -1,0 +1,1086 @@
+:: StoryTitle
+Design Journal
+
+
+:: StoryData
+{
+  "ifid": "5831A0B6-FF95-4C35-A6E5-CAED0F807519",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "JOURNALindex",
+  "tag-colors": {
+    "startup": "yellow"
+  },
+  "zoom": 0.6
+}
+
+
+:: Entry01 {"position":"1300,200","size":"100,100"}
+<div data-dj-entry="01"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry02 {"position":"1425,200","size":"100,100"}
+<div data-dj-entry="02"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry03 {"position":"1550,200","size":"100,100"}
+<div data-dj-entry="03"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry04 {"position":"1675,200","size":"100,100"}
+<div data-dj-entry="04"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry05 {"position":"1300,325","size":"100,100"}
+<div data-dj-entry="05"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry06 {"position":"1425,325","size":"100,100"}
+<div data-dj-entry="06"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry07 {"position":"1550,325","size":"100,100"}
+<div data-dj-entry="07"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry08 {"position":"1675,325","size":"100,100"}
+<div data-dj-entry="08"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry09 {"position":"1300,450","size":"100,100"}
+<div data-dj-entry="09"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry10 {"position":"1425,450","size":"100,100"}
+<div data-dj-entry="10"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry11 {"position":"1550,450","size":"100,100"}
+<div data-dj-entry="11"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry12 {"position":"1675,450","size":"100,100"}
+<div data-dj-entry="12"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry13 {"position":"1300,575","size":"100,100"}
+<div data-dj-entry="13"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry14 {"position":"1425,575","size":"100,100"}
+<div data-dj-entry="14"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry15 {"position":"1550,575","size":"100,100"}
+<div data-dj-entry="15"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry16 {"position":"1675,575","size":"100,100"}
+<div data-dj-entry="16"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry17 {"position":"1300,700","size":"100,100"}
+<div data-dj-entry="17"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry18 {"position":"1425,700","size":"100,100"}
+<div data-dj-entry="18"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry19 {"position":"1550,700","size":"100,100"}
+<div data-dj-entry="19"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry20 {"position":"1675,700","size":"100,100"}
+<div data-dj-entry="20"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry21 {"position":"1300,825","size":"100,100"}
+<div data-dj-entry="21"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: Entry22 {"position":"1425,825","size":"100,100"}
+<div data-dj-entry="22"
+     data-heading="Design Journal Setup"></div>
+
+[[Return to Journal Index->JOURNALindex]] 
+
+
+:: JOURNALindex {"position":"1050,175","size":"100,100"}
+{
+<div class="dj-index">
+
+<div class="dj-index-masthead">
+Institute for Applied Improbability / Design Research
+</div>
+
+<h1>My Design Journal</h1>
+
+<p class="dj-index-intro">
+A continuing record of creative investigations, experiments, discoveries, and design decisions.
+</p>
+
+<div data-dj-profile></div>
+
+<h2 class="dj-index-heading">Research Entries</h2>
+
+<div class="dj-index-group" style="--division-color:#798B70;">
+<h3>Orientation</h3>
+
+<div class="dj-index-entry">[[01 — Design Journal Setup->Entry01]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#8A789E;">
+<h3>Narrative Architecture</h3>
+
+<div class="dj-index-entry">[[02 — Passage Naming and Tagging->Entry02]]</div>
+<div class="dj-index-entry">[[03 — Story Mapping->Entry03]]</div>
+<div class="dj-index-entry">[[04 — Narrative Architecture Passages->Entry04]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#B87586;">
+<h3>Characters and Agency</h3>
+
+<div class="dj-index-entry">[[05 — Main Character->Entry05]]</div>
+<div class="dj-index-entry">[[06 — Interactive Conversation->Entry06]]</div>
+<div class="dj-index-entry">[[07 — Character Relationship->Entry07]]</div>
+<div class="dj-index-entry">[[08 — Character and Agency Passages->Entry08]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#B89A5C;">
+<h3>Interaction and Play</h3>
+
+<div class="dj-index-entry">[[09 — Interactive Mechanics->Entry09]]</div>
+<div class="dj-index-entry">[[10 — Interactive Loops->Entry10]]</div>
+<div class="dj-index-entry">[[11 — Interaction and Play Passages->Entry11]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#648D9B;">
+<h3>Interface and Experience</h3>
+
+<div class="dj-index-entry">[[12 — Chromatic Design->Entry12]]</div>
+<div class="dj-index-entry">[[13 — Image Design->Entry13]]</div>
+<div class="dj-index-entry">[[14 — Document Design->Entry14]]</div>
+<div class="dj-index-entry">[[15 — Interface and Experience Passages->Entry15]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#628A77;">
+<h3>World Systems</h3>
+
+<div class="dj-index-entry">[[16 — World System->Entry16]]</div>
+<div class="dj-index-entry">[[17 — Puzzle Design->Entry17]]</div>
+<div class="dj-index-entry">[[18 — World Systems Passages->Entry18]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#BA8466;">
+<h3>Generative Realities</h3>
+
+<div class="dj-index-entry">[[19 — Combinatorial Literature->Entry19]]</div>
+<div class="dj-index-entry">[[20 — Generative System->Entry20]]</div>
+<div class="dj-index-entry">[[21 — Generative Realities Passages->Entry21]]</div>
+</div>
+
+<div class="dj-index-group" style="--division-color:#52655D;">
+<h3>Final Project</h3>
+
+<div class="dj-index-entry">[[22 — Final Project->Entry22]]</div>
+</div>
+
+</div>
+}
+
+
+:: JOURNALstartup [startup] {"position":"1050,300","size":"100,100"}
+(set: $researcherName to "")
+(set: $projectTitle to "")
+(set: $projectSummary to "")
+(set: $entry01Date to "")
+(set: $entry02Date to "")
+(set: $entry03Date to "")
+(set: $entry04Date to "")
+(set: $entry05Date to "")
+(set: $entry06Date to "")
+(set: $entry07Date to "")
+(set: $entry08Date to "")
+(set: $entry09Date to "")
+(set: $entry10Date to "")
+(set: $entry11Date to "")
+(set: $entry12Date to "")
+(set: $entry13Date to "")
+(set: $entry14Date to "")
+(set: $entry15Date to "")
+(set: $entry16Date to "")
+(set: $entry17Date to "")
+(set: $entry18Date to "")
+(set: $entry19Date to "")
+(set: $entry20Date to "")
+(set: $entry21Date to "")
+(set: $entry20Date to "")
+
+
+
+:: StoryScript [script]
+(() => {
+  "use strict";
+  if (window.__designJournalMediaV1) return;
+  window.__designJournalMediaV1 = true;
+  const VERSION = 1, MAX = 20 * 1024 * 1024, TOTAL = 75 * 1024 * 1024;
+  const TYPES = {
+    image: ["image/png", "image/jpeg", "image/gif", "image/webp"],
+    video: ["video/mp4", "video/webm", "video/quicktime"],
+    audio: ["audio/mpeg", "audio/mp3", "audio/wav", "audio/x-wav", "audio/ogg", "audio/mp4", "audio/webm", "audio/aac", "audio/x-m4a"]
+  };
+  const EXTS = {png:"image/png", jpg:"image/jpeg", jpeg:"image/jpeg", gif:"image/gif", webp:"image/webp", mp4:"video/mp4", webm:"video/webm", mov:"video/quicktime", mp3:"audio/mpeg", wav:"audio/wav", ogg:"audio/ogg", m4a:"audio/mp4", aac:"audio/aac"};
+  const KEYS = Object.keys(TYPES);
+  const initial = () => ({version: VERSION, profile:{name:"",title:"",summary:""}, entries:{}});
+  const story = document.querySelector("tw-storydata");
+  // Distinguish story copies by name as well as IFID; backups allow deliberate transfer.
+  const STORE_KEY = (story?.getAttribute("ifid") || "design-journal") + "|" + (story?.getAttribute("name") || document.title || "Notebook");
+  let state = initial(), db = null, storageProblem = false, queue = Promise.resolve();
+  const mounted = new WeakSet(), controllers = new Map();
+  let seq = 0;
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = String(text);
+    return n;
+  }
+  function button(label, secondary=false) {
+    const b=el("button",secondary?"dj-secondary":"",label); b.type="button"; return b;
+  }
+  function field(parent,label,kind,value="",opts={}) {
+    const id="dj-control-"+(++seq), l=el("label","dj-label",label);
+    l.htmlFor=id;
+    const i=el(kind==="textarea"?"textarea":"input"); i.id=id;
+    if(kind==="textarea") { i.rows=opts.rows||4; i.value=value; }
+    else { i.type=kind; if(kind!=="file") i.value=value; }
+    if(opts.accept) i.accept=opts.accept;
+    if(opts.placeholder) i.placeholder=opts.placeholder;
+    parent.append(l,i); return i;
+  }
+  function paragraph(parent, text, cls="") {const p=el("p",cls,text); parent.append(p);return p;}
+  function status(parent) {const p=el("p","dj-message");p.setAttribute("aria-live","polite");parent.append(p);return p;}
+  function meta(parent,label,value) {const b=el("div");b.append(el("span","dj-record-label",label),el("div","dj-prose",value));parent.append(b);}
+  function readyDb() {
+    return new Promise((resolve,reject)=>{
+      try {
+        const req=indexedDB.open("InstituteDesignJournalV1",1);
+        req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains("notebooks"))req.result.createObjectStore("notebooks");};
+        req.onsuccess=()=>resolve(req.result);
+        req.onerror=()=>reject(req.error);
+        req.onblocked=()=>reject(new Error("Notebook storage is blocked."));
+      } catch(e) {reject(e);}
+    });
+  }
+  function getSaved() {
+    return new Promise((resolve,reject)=>{
+      try {const r=db.transaction("notebooks","readonly").objectStore("notebooks").get(STORE_KEY);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);}
+      catch(e){reject(e);}
+    });
+  }
+  function persist() {
+    const snapshot=structuredClone(state);
+    queue=queue.catch(()=>{}).then(()=>new Promise((resolve,reject)=>{
+      if(!db){reject(new Error("Browser storage unavailable"));return;}
+      try {
+        const tx=db.transaction("notebooks","readwrite");
+        tx.objectStore("notebooks").put(snapshot,STORE_KEY);
+        tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error("Storage interrupted"));
+      } catch(e){reject(e);}
+    }));
+    return queue.then(()=>{storageProblem=false;return true;},()=>{storageProblem=true;return false;});
+  }
+  function updateMessage(m,saved) {
+    m.textContent=saved?"Recorded on this browser. Export a backup or submission before closing.":"Recorded for this session only; browser storage is unavailable. Export now to avoid losing work.";
+  }
+  const loaded=(async()=>{
+    try {db=await readyDb();const saved=await getSaved();if(saved)state=validate(saved);}
+    catch(e){storageProblem=true;console.warn("Design Journal storage:",e.message);}
+  })();
+  function isDate(v){return /^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v));}
+  function formatDate(v){return v&&isDate(v)?new Intl.DateTimeFormat(undefined,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}).format(new Date(v+"T00:00:00Z")):v||"";}
+  function fileMime(file,kind) {
+    let mime=(file.type||"").toLowerCase();
+    if(!TYPES[kind].includes(mime)){const ext=file.name.split(".").pop().toLowerCase();mime=EXTS[ext]||""; if(ext==="webm"&&kind==="audio")mime="audio/webm";}
+    if(!TYPES[kind].includes(mime))throw new Error("Unsupported "+kind+" format: "+file.name);
+    return mime;
+  }
+  function readMedia(file,kind,description) {
+    return new Promise((resolve,reject)=>{
+      let mime;
+      try {mime=fileMime(file,kind);if(file.size>MAX)throw new Error(file.name+" exceeds the 20 MB per-file limit.");}
+      catch(e){reject(e);return;}
+      const reader=new FileReader();
+      reader.onerror=()=>reject(new Error("Could not read "+file.name));
+      reader.onload=()=>{const encoded=String(reader.result).split(",")[1];resolve({name:file.name,mime,size:file.size,data:"data:"+mime+";base64,"+encoded,description});};
+      reader.readAsDataURL(file);
+    });
+  }
+  function safeMedia(m,kind) {
+    if(!m||!TYPES[kind].includes(m.mime)||typeof m.data!=="string"||typeof m.name!=="string"||typeof m.description!=="string")return false;
+    const prefix="data:"+m.mime+";base64,";
+    if(!m.data.startsWith(prefix))return false;
+    const b=m.data.slice(prefix.length);
+    return b.length<=Math.ceil(MAX/3)*4+4 && /^[A-Za-z0-9+/]*={0,2}$/.test(b) && b.length%4===0 &&
+      Number.isInteger(m.size)&&m.size>=0&&m.size<=MAX && Math.floor(b.length*3/4)-(b.endsWith("==")?2:b.endsWith("=")?1:0)===m.size;
+  }
+  function sizeOf(s){return Object.values(s.entries).reduce((a,e)=>a+KEYS.reduce((b,k)=>b+(e.media[k]?.size||0),0),0);}
+  function string(v,max=100000) {if(typeof v!=="string"||v.length>max)throw new Error("Invalid journal text.");return v;}
+  function validate(raw) {
+    if(!raw||raw.version!==VERSION||!raw.profile||!raw.entries||typeof raw.entries!=="object"||Array.isArray(raw.entries))throw new Error("Not a compatible Design Journal backup.");
+    const result=initial();
+    for(const k of ["name","title","summary"])result.profile[k]=string(raw.profile[k],10000);
+    const items=Object.entries(raw.entries);if(items.length>100)throw new Error("Too many entries.");
+    for(const [id,e] of items) {
+      if(!/^\d{1,4}$/.test(id)||!e||!e.media||!isDate(e.date))throw new Error("Invalid entry in backup.");
+      // Preserve reflections from the earlier template as part of the main prose.
+      const legacyReflection=string(e.reflection||"");
+      const writing=string(e.text)+(legacyReflection.trim()?"\n\nReflection and next steps\n"+legacyReflection:"");
+      const v={id,date:e.date,heading:string(e.heading,300),text:writing,reflection:"",code:string(e.code||""),media:{}};
+      for(const k of KEYS)if(e.media[k]!=null){if(!safeMedia(e.media[k],k))throw new Error("Invalid "+k+" in backup.");v.media[k]={...e.media[k]};}
+      result.entries[id]=v;
+    }
+    if(sizeOf(result)>TOTAL)throw new Error("Journal exceeds the 75 MB total media limit.");
+    return result;
+  }
+  function mediaFigure(kind,m) {
+    if(!safeMedia(m,kind))return null;
+    const f=el("figure"), media=el(kind==="image"?"img":kind);
+    media.src=m.data;
+    if(kind==="image")media.alt=m.description;
+    else {media.controls=true; media.preload="metadata"; if(kind==="video")media.playsInline=true;}
+    f.append(media,el("figcaption","",m.description+" ("+m.name+")"));
+    return f;
+  }
+  function profileCard(parent,profile) {
+    const box=el("div","dj-paper dj-meta");
+    meta(box,"Researcher",profile.name||"Not recorded");
+    meta(box,"Project Title",profile.title||"Not recorded");
+    parent.append(box);
+    if(profile.summary){const p=el("div","dj-paper");meta(p,"Project Plot Summary",profile.summary);parent.append(p);}
+  }
+  function entryCard(parent,e,profile,includeProfile=true) {
+    parent.append(el("h2","",e.heading||"Research Entry "+e.id),el("span","dj-date",formatDate(e.date)));
+    if(includeProfile)profileCard(parent,profile);
+    const prose=el("div","dj-paper");
+    prose.append(el("h3","","Written Investigation"),el("div","dj-prose",e.text));parent.append(prose);
+    for(const k of KEYS)if(e.media[k]){const f=mediaFigure(k,e.media[k]);if(f)parent.append(f);}
+    if(e.code){const code=el("div","dj-paper");code.append(el("h3","","Code specimen"),el("pre","",e.code));parent.append(code);}
+
+  }
+  function download(blob,filename) {
+    const u=URL.createObjectURL(blob), a=el("a");a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),15000);
+  }
+  function filename(ext) {
+    const n=(state.profile.name||"Researcher").replace(/[^a-zA-Z0-9_-]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60)||"Researcher";
+    return "Design-Journal-"+n+"-"+new Date().toISOString().slice(0,10)+"."+ext;
+  }
+  function sorted(){return Object.values(state.entries).sort((a,b)=>Number(a.id)-Number(b.id));}
+  function exportBackup(){download(new Blob([JSON.stringify(state)],{type:"application/json"}),filename("json"));}
+  function exportHTML(){
+    const doc=document.implementation.createHTMLDocument("Design Journal — "+(state.profile.name||"Researcher"));
+    const charset=doc.createElement("meta");charset.setAttribute("charset","utf-8");doc.head.prepend(charset);
+    const viewport=doc.createElement("meta");viewport.name="viewport";viewport.content="width=device-width,initial-scale=1";doc.head.append(viewport);
+    const style=doc.createElement("style");
+    // Copy the scoped notebook CSS from the current story if available, plus a robust offline fallback.
+    style.textContent="body{margin:auto;padding:2rem 1rem;max-width:900px;background:#e4dcc8;color:#344d62;font:16px/1.65 system-ui,sans-serif} .dj-notebook{background:#f5efdf;border:1px solid #c8bea7;border-left:4px solid #b87570;padding:1.5rem;margin:1rem 0;overflow-wrap:anywhere}h1,h2,h3{font-family:Georgia,serif;color:#465440} .dj-paper,figure{background:#fffdf6;border:1px solid #c8bea7;padding:1rem;margin:1rem 0} .dj-prose,figcaption,pre{white-space:pre-wrap;overflow-wrap:anywhere}img,video,audio{max-width:100%;display:block}img,video{width:100%;max-height:65vh;object-fit:contain;height:auto}audio{width:100%} .dj-meta{display:flex;flex-wrap:wrap;gap:2rem} .dj-record-label{font-weight:bold;display:block}.dj-date{font-family:monospace;background:#e9e2cc;padding:.3em .6em;border:1px solid #a79d85}.dj-note{background:#f0e2a6;padding:1em;margin:1em 0;white-space:pre-wrap}figcaption{font: .9em/1.5 monospace;margin-top:.6em}pre{background:#e4ebdf;padding:1em}a{color:#235f57;text-decoration:underline}";
+    doc.head.append(style);
+    const cover=el("header","dj-notebook");cover.append(el("h1","","Design Journal"));profileCard(cover,state.profile);
+    const index=el("nav");index.setAttribute("aria-label","Journal entries");index.append(el("h2","","Research entries"));
+    const list=el("ul");
+    for(const e of sorted()){const li=el("li"),a=el("a","",e.heading||"Entry "+e.id);a.href="#entry-"+e.id;li.append(a);list.append(li);}
+    index.append(list);cover.append(index);doc.body.append(doc.adoptNode(cover));
+    for(const e of sorted()){const section=el("article","dj-notebook");section.id="entry-"+e.id;entryCard(section,e,state.profile,false);doc.body.append(doc.adoptNode(section));}
+    if(!sorted().length)doc.body.append(doc.adoptNode(el("p","","No journal entries have been recorded.")));
+    download(new Blob(["<!DOCTYPE html>\n"+doc.documentElement.outerHTML],{type:"text/html;charset=utf-8"}),filename("html"));
+  }
+  function tools(parent, message) {
+    const row=el("div","dj-actions"), html=button("Export Journal HTML",true), backup=button("Download Editable Backup",true), restore=button("Restore Backup",true);
+    const f=el("input");f.type="file";f.accept=".json,application/json";f.hidden=true;
+    html.addEventListener("click",()=>{if(!sorted().length){message.textContent="Record at least one entry before exporting.";return;}try{exportHTML();message.textContent="Export prepared. Open the downloaded HTML to verify it before submitting.";}catch(e){message.textContent=e.message;}});
+    backup.addEventListener("click",()=>{try{exportBackup();message.textContent="Editable backup prepared. Keep it with your Twine project.";}catch(e){message.textContent=e.message;}});
+    restore.addEventListener("click",()=>f.click());
+    f.addEventListener("change",async()=>{
+      if(!f.files?.[0])return;
+      try {
+        if(f.files[0].size>110*1024*1024)throw new Error("Backup is too large.");
+        const incoming=validate(JSON.parse(await f.files[0].text()));
+        if((sorted().length||state.profile.name)&&!window.confirm("Replace the current recorded notebook with this backup? Download a backup of your current work first if needed."))return;
+        state=incoming;const saved=await persist();
+        for(const [node,render] of controllers){if(node.isConnected)render();else controllers.delete(node);}
+        // The original status node might have been removed by the render.
+        const active=parent.querySelector(".dj-message");if(active)updateMessage(active,saved);
+      }catch(e){message.textContent="Could not restore: "+e.message;}
+      finally{f.value="";}
+    });
+    row.append(html,backup,restore,f);parent.append(row);
+  }
+  function mountProfile(node) {
+    let editing=!state.profile.name, lastSaved=null;
+    function render(){
+      node.replaceChildren();node.classList.add("dj-notebook");node.append(el("div","dj-kicker","Institute for Applied Improbability / Field Notebook"),el("h2","","Researcher Registration"));
+      if(editing){
+        const name=field(node,"Researcher name","text",state.profile.name),title=field(node,"Project title","text",state.profile.title),summary=field(node,"Project plot summary","textarea",state.profile.summary,{rows:5});
+        const submit=button("Register Research Project"),m=status(node);
+        submit.addEventListener("click",async()=>{if(!name.value.trim()||!title.value.trim()||!summary.value.trim()){m.textContent="Complete all three fields.";return;}
+          state.profile={name:name.value.trim(),title:title.value.trim(),summary:summary.value.trim()};submit.disabled=true;lastSaved=await persist();editing=false;render();
+        });
+        const row=el("div","dj-actions");row.append(submit);if(state.profile.name){const cancel=button("Cancel",true);cancel.onclick=()=>{editing=false;render();};row.append(cancel);}node.append(row);
+      }else{
+        profileCard(node,state.profile);const edit=button("Revise research project information",true);edit.onclick=()=>{editing=true;render();};node.append(edit);
+        const m=status(node);if(lastSaved!==null)updateMessage(m,lastSaved);
+      }
+      const m=status(node);tools(node,m);
+      if(storageProblem)m.textContent="Browser storage may be unavailable. Keep an editable backup before closing.";
+    }
+    controllers.set(node,()=>{editing=!state.profile.name;render();});render();
+  }
+  function mediaControl(parent,kind,old) {
+    const box=el("section","dj-section"), head=el("div","dj-section-head"), cap=kind[0].toUpperCase()+kind.slice(1);
+    const title=el("h3","",cap+" documentation"), skipWrap=el("label","dj-skip"), flag=el("input");flag.type="checkbox";flag.checked=!old;
+    skipWrap.append(flag,document.createTextNode("N/A"));head.append(title,skipWrap);box.append(head);
+    const fields=el("div"), hint=paragraph(fields,old?"Currently attached: "+old.name+" — choose a new file only to replace it.":"Choose a file from your computer (up to 20 MB).","dj-caption");
+    const file=field(fields,cap+" file","file","",{accept:TYPES[kind].join(",")});
+    const desc=field(fields,kind==="image"?"Caption / descriptive alternative text":"Caption / transcript or description","textarea",old?.description||"",{rows:2});
+    if(kind!=="image")paragraph(fields,"Include a transcript or description of meaningful sounds or visual content; use an accessible captioned video when possible.","dj-caption");
+    fields.hidden=flag.checked;flag.onchange=()=>{fields.hidden=flag.checked;};box.append(fields);parent.append(box);
+    return {flag,file,desc,old};
+  }
+  function mountEntry(node,id) {
+    let editing=!state.entries[id],lastSaved=null;
+    const defaultHeading=node.dataset.heading||"Research Entry "+id;
+    function render() {
+      node.classList.add("dj-notebook");node.replaceChildren();node.append(el("div","dj-kicker","Field Notes / Investigation "+id));
+      const old=state.entries[id];
+      if(!editing&&old){
+        entryCard(node,old,state.profile);
+        const row=el("div","dj-actions"), edit=button("Revise Journal Entry",true);edit.onclick=()=>{editing=true;render();};row.append(edit);node.append(row);
+        const m=status(node);if(lastSaved!==null)updateMessage(m,lastSaved);tools(node,m);return;
+      }
+      node.append(el("h2","","Prepare Research Entry"));
+      if(state.profile.name)paragraph(node,state.profile.name+" / "+state.profile.title,"dj-caption");
+      const heading=field(node,"Investigation title","text",old?.heading||defaultHeading);
+      const date=field(node,"Date of investigation","date",old?.date||"");
+      const text=field(node,"Written investigation","textarea",old?.text||"",{rows:8,placeholder:"Describe what you investigated, created, tested, and discovered."});
+      const controls={};
+      for(const k of KEYS)controls[k]=mediaControl(node,k,old?.media?.[k]);
+      const codeSection=el("section","dj-section"), codeHead=el("div","dj-section-head");
+      const codeSkipLabel=el("label","dj-skip"), codeSkip=el("input");
+      codeSkip.type="checkbox";codeSkip.checked=!old?.code?.trim();
+      codeSkipLabel.append(codeSkip,document.createTextNode("N/A"));
+      codeHead.append(el("h3","","Code specimen"),codeSkipLabel);codeSection.append(codeHead);
+      const codeFields=el("div");
+      const code=field(codeFields,"Code","textarea",old?.code||"",{rows:6,placeholder:"Paste code as evidence; it will be displayed as text."});
+      codeFields.hidden=codeSkip.checked;
+      codeSkip.onchange=()=>{codeFields.hidden=codeSkip.checked;};
+      codeSection.append(codeFields);node.append(codeSection);
+      const actions=el("div","dj-actions"), submit=button("Record Journal Entry"),m=status(node);
+      submit.addEventListener("click",async()=>{
+        if(!state.profile.name){m.textContent="Register your research project on the journal index first.";return;}
+        if(!heading.value.trim()||!isDate(date.value)||!text.value.trim()){m.textContent="Enter a title, a valid date, and written investigation.";return;}
+        submit.disabled=true;m.textContent="Preparing media…";
+        try {
+          const media={};
+          for(const k of KEYS){
+            const c=controls[k];if(c.flag.checked)continue;
+            const desc=c.desc.value.trim();if(!desc)throw new Error("Enter a description for the "+k+".");
+            if(c.file.files?.[0])media[k]=await readMedia(c.file.files[0],k,desc);
+            else if(c.old)media[k]={...c.old,description:desc};
+            else throw new Error("Choose a "+k+" file or mark it N/A.");
+          }
+          if(!codeSkip.checked&&!code.value.trim())throw new Error("Enter a code specimen or mark it N/A.");
+          const record={id,heading:heading.value.trim(),date:date.value,text:text.value.trim(),reflection:"",code:codeSkip.checked?"":code.value,media};
+          const candidate={...state,entries:{...state.entries,[id]:record}};
+          if(sizeOf(candidate)>TOTAL)throw new Error("Your notebook exceeds 75 MB total media. Compress recordings or remove older attachments.");
+          validate(candidate);state=candidate;lastSaved=await persist();editing=false;render();
+        }catch(e){m.textContent=e.message;submit.disabled=false;}
+      });
+      actions.append(submit);
+      if(old){const cancel=button("Cancel revision",true);cancel.onclick=()=>{editing=false;render();};actions.append(cancel);}
+      node.append(actions,m);
+      if(storageProblem)paragraph(node,"Browser storage may be unavailable. Export a backup after recording.","dj-caption");
+    }
+    controllers.set(node,()=>{editing=!state.entries[id];render();});render();
+  }
+  function scan() {
+    for(const node of document.querySelectorAll("[data-dj-profile],[data-dj-entry]")){
+      if(mounted.has(node))continue;mounted.add(node);
+      if(node.hasAttribute("data-dj-profile"))mountProfile(node);
+      else {const id=node.dataset.djEntry;if(/^\d{1,4}$/.test(id))mountEntry(node,id);else node.textContent="Journal entry needs a numeric data-dj-entry identifier.";}
+    }
+    for(const node of controllers.keys())if(!node.isConnected)controllers.delete(node);
+  }
+  loaded.then(()=>{scan();new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true});});
+})();
+
+
+:: StoryStylesheet [stylesheet]
+tw-story {
+  background: #f5f0e5;
+  color: #302638;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+  padding: 4vh 6vw;
+}
+tw-passage { max-width: 820px; margin: 0 auto; }
+tw-passage h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.13;
+  color: #472746;
+  margin: 0.6em 0 0.65em;
+}
+tw-passage h2 {
+  color: #4e3453;
+  font-size: 1.22em;
+  border-top: 1px solid #cbbdcb;
+  padding-top: .85em;
+  margin-top: 1.6em;
+}
+.journal-masthead {
+  background: #e3d4e6;
+  border-left: 4px solid #754675;
+  color: #3a253e;
+  padding: .6em .85em;
+  font-size: .88em;
+  font-weight: bold;
+}
+tw-link, .enchantment-link { color: #155e57; text-decoration: underline; font-weight: 650; }
+tw-link:hover, .enchantment-link:hover { color: #70345f; }
+tw-link:focus-visible, .enchantment-link:focus-visible { outline: 2px solid #70345f; outline-offset: 3px; }
+tw-passage img { max-width: 100%; height: auto; }
+tw-passage pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #e0eadf; padding: .8em; }
+tw-sidebar { color: #472746; }
+@media (max-width: 600px) { tw-story { padding: 2vh 5vw; font-size: 16px; } }
+
+.dj-notebook {
+  --paper: #f5efdf;
+  --ink: #344d62;
+  --olive: #465440;
+  --line: #c8bea7;
+  --red: #b87570;
+  box-sizing: border-box;
+  position: relative;
+  margin: 1.4em 0;
+  padding: clamp(16px, 4vw, 32px);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--red);
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(transparent 0 31px, rgba(88,119,150,.09) 31px 32px);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  box-shadow: 3px 5px 12px #0002;
+  overflow-wrap: anywhere;
+}
+.dj-notebook *, .dj-notebook *::before, .dj-notebook *::after { box-sizing: border-box; }
+.dj-notebook h2, .dj-notebook h3 {
+  color: var(--olive); font-family: Georgia, serif; font-style: italic; line-height: 1.25;
+  margin: .35em 0 .65em; font-weight: 600;
+}
+.dj-notebook h2 { font-size: clamp(24px, 4vw, 32px); }
+.dj-notebook h3 { font-size: 21px; }
+.dj-notebook p { margin: .6em 0; }
+.dj-notebook .dj-kicker, .dj-notebook .dj-caption {
+  font-family: "Courier New", monospace; color: #625c4e; font-size: .86em; line-height: 1.5;
+}
+.dj-notebook .dj-kicker { letter-spacing: .06em; }
+.dj-notebook .dj-label { display: block; font-weight: 650; color: var(--olive); margin: .9em 0 .25em; }
+.dj-notebook input:not([type=checkbox]), .dj-notebook textarea {
+  display: block; width: 100%; margin: .3em 0 .5em; padding: 10px 12px;
+  border: 1px solid #a79d85; border-radius: 3px; background: #fffdf6; color: var(--ink);
+  font: inherit; box-shadow: none; min-width: 0;
+}
+.dj-notebook input[type=file] { font-size: .88em; }
+.dj-notebook textarea { resize: vertical; min-height: 6em; }
+.dj-notebook input[type=checkbox] { width: 1.1em; height: 1.1em; accent-color: #465440; margin: 0 .4em 0 0; }
+.dj-notebook label.dj-skip { display: inline-flex; align-items: center; cursor: pointer; white-space: nowrap; color: #465440; font-size: .9em; }
+.dj-notebook .dj-section { border-top: 1px solid #b8ad95; padding-top: .85em; margin-top: 1.3em; }
+.dj-notebook .dj-section-head, .dj-notebook .dj-actions { display: flex; gap: .65em; align-items: center; flex-wrap: wrap; }
+.dj-notebook .dj-section-head { justify-content: space-between; }
+.dj-notebook .dj-actions { margin-top: 1.15em; }
+.dj-notebook button, .dj-notebook a.dj-button {
+  appearance: none; display: inline-block; font: 600 .9em/1.35 system-ui,sans-serif; cursor: pointer;
+  background: #465440; color: #fffdf6; border: 1px solid #465440; padding: .65em .95em;
+  border-radius: 3px; box-shadow: none; text-decoration: none;
+}
+.dj-notebook button.dj-secondary { background: #fffdf6; color: #344d62; border-color: #a79d85; }
+.dj-notebook button:hover { filter: brightness(.93); }
+.dj-notebook button:focus-visible, .dj-notebook input:focus-visible, .dj-notebook textarea:focus-visible, .dj-notebook a:focus-visible { outline: 3px solid #386b90; outline-offset: 2px; }
+.dj-notebook button:disabled { opacity: .55; cursor: progress; }
+.dj-notebook .dj-message { color: #7c302b; font-size: .9em; min-height: 1.3em; }
+.dj-notebook .dj-paper {
+  background: #fffdf6; border: 1px solid #c8bea7; padding: clamp(12px, 3vw, 22px);
+  margin: .9em 0; box-shadow: 2px 3px 6px #0001;
+}
+.dj-notebook .dj-prose { white-space: pre-wrap; line-height: 1.8; }
+.dj-notebook .dj-record-label { display: block; font-weight: 700; color: #465440; font-size: .88em; }
+.dj-notebook .dj-meta { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: .8em; }
+.dj-notebook .dj-date { display: inline-block; font-family: "Courier New", monospace; background: #e9e2cc; padding: .2em .65em; border: 1px solid #a79d85; transform: rotate(-1deg); color: #344d62; }
+.dj-notebook figure { margin: 1.1em 0; background: #fffdf6; border: 1px solid #c8bea7; padding: 10px; box-shadow: 2px 3px 6px #0002; }
+.dj-notebook figure img, .dj-notebook video { display: block; width: 100%; max-height: 65vh; object-fit: contain; height: auto; }
+.dj-notebook audio { display: block; width: 100%; }
+.dj-notebook figcaption { white-space: pre-wrap; margin: .55em 0 0; color: #554e3f; font-family: "Courier New", monospace; font-size: .85em; }
+.dj-notebook .dj-note { background: #f0e2a6; color: #50432a; padding: 1em; margin: 1.2em 0; border-left: 3px solid #b69c53; white-space: pre-wrap; }
+.dj-notebook pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: .9em; background: #e4ebdf; color: #2c4638; border: 1px solid #a8b8a1; }
+.dj-notebook [hidden] { display: none !important; }
+.dj-notebook a { color: #235f57; text-decoration: underline; }
+
+
+tw-passage:has(.dj-notebook) {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  padding: 0;
+  background-image: none;
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+
+tw-passage .dj-notebook {
+  --paper: #fbf9f1;
+  --ink: #263d3c;
+  --olive: #35584c;
+  --line: #d6d5c7;
+  --red: #b66d56;
+  position: relative;
+  margin: 1.25rem 0;
+  padding: clamp(18px, 4vw, 36px);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid #d2d1c3;
+  border-left: 5px solid #35584c;
+  border-radius: 3px 13px 13px 3px;
+  box-shadow: 0 3px 8px rgba(43,53,44,.06),
+              0 16px 36px rgba(43,53,44,.08);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-style: normal;
+}
+tw-passage .dj-notebook .dj-kicker {
+  display: block;
+  color: #546b62;
+  font: 600 .73rem/1.5 "Courier New", monospace;
+  letter-spacing: .065em;
+  border-bottom: 1px solid #c9cec1;
+  padding: 0 0 12px;
+  margin-bottom: 21px;
+}
+tw-passage .dj-notebook h2 {
+  font: 600 clamp(1.75rem, 4vw, 2.5rem)/1.15 Georgia, serif;
+  letter-spacing: -.035em;
+  color: #263d3c;
+  margin: 0 0 22px;
+}
+tw-passage .dj-notebook h3 {
+  font: 650 1rem/1.4 system-ui, sans-serif;
+  letter-spacing: -.015em;
+  margin: 0;
+  color: #35584c;
+}
+tw-passage .dj-notebook p,
+tw-passage .dj-notebook .dj-prose {
+  font-style: normal;
+  font-weight: 400;
+}
+tw-passage .dj-notebook .dj-prose { line-height: 1.8; }
+tw-passage .dj-notebook .dj-caption {
+  color: #64736a;
+  font: 400 .82rem/1.55 system-ui, sans-serif;
+}
+
+
+tw-passage .dj-notebook .dj-label {
+  margin: 1.15em 0 .35em;
+  color: #35584c;
+  font: 650 .87rem/1.45 system-ui, sans-serif;
+}
+tw-passage .dj-notebook input:not([type="checkbox"]),
+tw-passage .dj-notebook textarea {
+  width: 100%;
+  min-width: 0;
+  color: #263d3c;
+  background: #fffef9;
+  border: 1px solid #c5cabe;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font: 400 .96rem/1.6 system-ui, sans-serif;
+  box-shadow: 0 1px 2px #233a2c08;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+tw-passage .dj-notebook input::placeholder,
+tw-passage .dj-notebook textarea::placeholder { color: #77817a; opacity: 1; }
+tw-passage .dj-notebook textarea { min-height: 8rem; resize: vertical; }
+tw-passage .dj-notebook textarea:focus,
+tw-passage .dj-notebook input:not([type=checkbox]):focus {
+  outline: 2px solid #658f7a;
+  outline-offset: 2px;
+  border-color: #658f7a;
+}
+tw-passage .dj-notebook input[type="file"] {
+  padding: 8px;
+  min-height: 44px;
+}
+tw-passage .dj-notebook input[type="file"]::file-selector-button {
+  background: #e7eee5;
+  color: #294638;
+  border: 0;
+  border-radius: 4px;
+  font: 650 .83rem system-ui, sans-serif;
+  padding: 8px 12px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+
+tw-passage .dj-notebook .dj-section {
+  margin-top: 12px;
+  padding: 14px 16px;
+  background: #f3f3e9;
+  border: 1px solid #d8dbce;
+  border-radius: 8px;
+}
+tw-passage .dj-notebook .dj-section:has(.dj-skip input:checked) {
+  background: #f8f7ef;
+  border-color: #e1e1d7;
+}
+tw-passage .dj-notebook .dj-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+tw-passage .dj-notebook .dj-skip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #4d6155;
+  background: #e8ece3;
+  border: 1px solid #d0d8ca;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font: 600 .78rem/1.3 system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+tw-passage .dj-notebook .dj-skip input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #35584c;
+}
+
+tw-passage .dj-notebook .dj-actions {
+  gap: 9px;
+  margin-top: 20px;
+  align-items: stretch;
+}
+tw-passage .dj-notebook button,
+tw-passage .dj-notebook a.dj-button {
+  font: 650 .88rem/1.35 system-ui, sans-serif;
+  color: #fbf9f1;
+  background: #35584c;
+  border: 1px solid #35584c;
+  border-radius: 6px;
+  padding: 11px 16px;
+  box-shadow: 0 2px 3px #233a2c12;
+  cursor: pointer;
+  text-decoration: none;
+}
+tw-passage .dj-notebook button.dj-secondary {
+  background: transparent;
+  color: #35584c;
+  border-color: #bfc9bb;
+  box-shadow: none;
+}
+tw-passage .dj-notebook button:hover { background: #28483d; color: #fff; }
+tw-passage .dj-notebook button.dj-secondary:hover { background: #e9eee5; color: #294638; }
+tw-passage .dj-notebook button:focus-visible,
+tw-passage .dj-notebook .dj-skip input:focus-visible {
+  outline: 3px solid #b66d56;
+  outline-offset: 3px;
+}
+tw-passage .dj-notebook .dj-message {
+  font: 400 .84rem/1.5 system-ui, sans-serif;
+  color: #79503d;
+  min-height: 0;
+}
+tw-passage .dj-notebook .dj-message:empty { display: none; }
+
+
+tw-passage .dj-notebook .dj-paper {
+  background: #fffef8;
+  border: 1px solid #deded0;
+  border-radius: 7px;
+  padding: clamp(14px, 3vw, 22px);
+  box-shadow: none;
+  margin: 16px 0;
+}
+tw-passage .dj-notebook .dj-paper h3 { margin-bottom: 12px; }
+tw-passage .dj-notebook .dj-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(175px,1fr));
+  gap: 17px;
+  background: #e8eee5;
+}
+tw-passage .dj-notebook .dj-record-label {
+  color: #52695b;
+  font: 650 .76rem/1.4 system-ui,sans-serif;
+  letter-spacing: .035em;
+  margin-bottom: 4px;
+}
+tw-passage .dj-notebook .dj-date {
+  display: inline-block;
+  background: #f4e8dd;
+  color: #774d3c;
+  border: 1px solid #d9bbaa;
+  border-radius: 4px;
+  font: 650 .81rem/1.3 "Courier New", monospace;
+  padding: 7px 11px;
+  transform: none;
+}
+
+
+tw-passage .dj-notebook figure {
+  margin: 18px 0;
+  padding: 10px 10px 13px;
+  background: white;
+  border: 1px solid #d6d7ca;
+  border-radius: 7px;
+  box-shadow: 0 4px 12px #233a2c0c;
+}
+tw-passage .dj-notebook figure img,
+tw-passage .dj-notebook video {
+  border-radius: 3px;
+}
+tw-passage .dj-notebook figcaption {
+  color: #57655b;
+  font: 400 .8rem/1.55 "Courier New", monospace;
+  padding: 5px 3px 0;
+}
+tw-passage .dj-notebook pre {
+  font: 400 .85rem/1.65 "Courier New", monospace;
+  color: #dceadd;
+  background: #263d3c;
+  border: 0;
+  border-radius: 6px;
+  padding: 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+tw-passage:has(.dj-notebook) > tw-link {
+  font: 600 .88rem/1.6 system-ui,sans-serif;
+  color: #35584c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 520px) {
+  tw-passage .dj-notebook { padding: 17px; }
+  tw-passage .dj-notebook .dj-section { padding: 12px; }
+  tw-passage .dj-notebook .dj-actions button { flex: 1 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  tw-passage .dj-notebook input,
+  tw-passage .dj-notebook textarea { transition: none; }
+}
+
+/* Design Journal — Index */
+
+.dj-index {
+    background: #FBF9F1;
+    color: #263D3C;
+    padding: clamp(18px, 4vw, 36px);
+    border: 1px solid #D2D1C3;
+    border-left: 5px solid #35584C;
+    border-radius: 3px 13px 13px 3px;
+    box-shadow: 0 8px 30px rgba(43,53,44,0.08);
+    font-family: system-ui, sans-serif;
+    font-style: normal;
+}
+
+.dj-index-masthead {
+    font-family: "Courier New", monospace;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #546B62;
+    border-bottom: 1px solid #C9CEC1;
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+}
+
+.dj-index h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    color: #263D3C;
+    margin: 0 0 15px;
+}
+
+.dj-index-intro {
+    color: #64736A;
+    font-family: system-ui, sans-serif;
+    font-style: normal;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.dj-index .dj-notebook {
+    box-shadow: none;
+    border: 1px solid #C9D3C5;
+    border-left: 4px solid #658F7A;
+    border-radius: 8px;
+    background: #EDF1E8;
+}
+
+.dj-index-heading {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    font-style: normal;
+    color: #263D3C;
+    margin: 36px 0 18px;
+}
+
+/* Division cards */
+
+.dj-index-group {
+    background: #F4F4EC;
+    border: 1px solid #D8DBCE;
+    border-left: 4px solid var(--division-color);
+    border-radius: 6px;
+    padding: 16px 18px 8px;
+    margin-bottom: 14px;
+}
+
+.dj-index-group h3 {
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 650;
+    font-style: normal;
+    letter-spacing: 0.01em;
+    color: #35584C;
+    margin: 0 0 8px;
+}
+
+/* Individual journal entries */
+
+.dj-index-entry {
+    border-top: 1px solid #DDE0D4;
+    margin: 0;
+}
+
+.dj-index-entry tw-link,
+.dj-index-entry .enchantment-link {
+    display: block;
+    position: relative;
+    padding: 12px 26px 12px 4px;
+    color: #344D62;
+    font-family: system-ui, sans-serif;
+    font-size: 0.92rem;
+    font-style: normal;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+}
+
+.dj-index-entry tw-link::after,
+.dj-index-entry .enchantment-link::after {
+    content: "›";
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #708579;
+    font-size: 1.4em;
+}
+
+.dj-index-entry tw-link:hover,
+.dj-index-entry .enchantment-link:hover {
+    background: #E5EBE0;
+    color: #263D3C;
+}
+
+.dj-index-entry tw-link:focus-visible,
+.dj-index-entry .enchantment-link:focus-visible {
+    outline: 2px solid #B66D56;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dj-index-entry tw-link,
+    .dj-index-entry .enchantment-link {
+        transition: none;
+    }
+}
